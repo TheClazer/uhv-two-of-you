@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Two of You — A Lifetime Between the Body and the 'I'</title>
+<meta name="description" content="An interactive Universal Human Values piece on the co-existence of the sentient 'I' and the material Body — happiness (Sukh) versus physical facility (Suvidha)." />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="halves"><div class="half" id="halfL"></div><div class="half" id="halfR"></div></div>
+  <div id="seam"></div>
+  <canvas id="dust"></canvas>
+  <div id="vignette"></div>
+
+  <!-- persistent HUD (meters + lifeline + life-record), shown only during the life -->
+  <div id="hud">
+    <div id="lifeline">
+      <div id="ageRow"><span id="ageNum">17</span><span id="ageWord">years old</span></div>
+      <div id="lifebarWrap"><div id="lifebar"></div></div>
+      <div id="lifeword">The body's remaining time</div>
+      <div id="dots" aria-hidden="true"></div>
+    </div>
+    <div class="meter" id="meterL"><div class="fill" id="fillL"></div></div>
+    <div class="meter" id="meterR"><div class="fill" id="fillR"></div></div>
+    <div class="mlabel" id="labelL"><span>Body · Suvidha</span><b>Physical Facility</b><span class="mval" id="valL">0</span></div>
+    <div class="mlabel" id="labelR"><span>The 'I' · Sukh</span><b>Happiness</b><span class="mval" id="valR">55</span></div>
+  </div>
+
+  <div id="stage"></div>
+
+  <button id="audioBtn"><span class="dot"></span>Sound</button>
+  <button id="skipBtn" style="display:none">Skip to begin</button>
+
+  <!-- plain (non-module) scripts so the page runs by double-click, offline, with no server -->
+  <script src="js/stages.js"></script>
+  <script src="js/atmosphere.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

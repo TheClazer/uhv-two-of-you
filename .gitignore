@@ -1,0 +1,15 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / tooling
+.vscode/
+.idea/
+.claude/
+*.swp
+
+# Build / deploy artifacts (none required — this is a static site)
+node_modules/
+dist/
+*.log
